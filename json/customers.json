@@ -1,0 +1,347 @@
+{
+    "customers": [
+        {
+            "id": "c001",
+            "firstName": "Emma",
+            "lastName": "Rodriguez",
+            "email": "emma.rodriguez@example.com",
+            "phone": "+1-206-555-0143",
+            "address": {
+                "street": "412 Harbor Ave",
+                "city": "Seattle",
+                "state": "WA",
+                "zip": "98101",
+                "country": "USA"
+            },
+            "joinDate": "2022-03-15",
+            "loyaltyPoints": 420,
+            "preferences": {
+                "favoriteItems": ["Smoked Brisket", "BBQ Ribs"],
+                "dietaryRestrictions": []
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1001",
+                    "date": "2024-05-12",
+                    "items": [
+                        { "productId": "p01", "name": "Smoked Brisket (lb)", "category": "Meat", "quantity": 2, "price": 14.5 },
+                        { "productId": "p07", "name": "House BBQ Sauce", "category": "Sauce", "quantity": 1, "price": 6.0 }
+                    ],
+                    "total": 35.0
+                },
+                {
+                    "orderId": "o0920",
+                    "date": "2023-11-03",
+                    "items": [
+                        { "productId": "p03", "name": "Cornbread", "category": "Sides", "quantity": 3, "price": 3.0 }
+                    ],
+                    "total": 9.0
+                }
+            ],
+            "notes": "Prefers extra smoky flavor."
+        },
+        {
+            "id": "c002",
+            "firstName": "Liam",
+            "lastName": "Nguyen",
+            "email": "liam.nguyen@example.com",
+            "phone": "+1-312-555-0198",
+            "address": {
+                "street": "89 W Monroe St Apt 3B",
+                "city": "Chicago",
+                "state": "IL",
+                "zip": "60603",
+                "country": "USA"
+            },
+            "joinDate": "2021-07-22",
+            "loyaltyPoints": 1280,
+            "preferences": {
+                "favoriteItems": ["Pulled Pork Sandwich"],
+                "dietaryRestrictions": ["gluten"]
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1105",
+                    "date": "2024-10-05",
+                    "items": [
+                        { "productId": "p05", "name": "Pulled Pork Sandwich", "category": "Sandwich", "quantity": 2, "price": 10.0 },
+                        { "productId": "p10", "name": "Coleslaw", "category": "Sides", "quantity": 2, "price": 3.5 }
+                    ],
+                    "total": 27.0
+                }
+            ],
+            "notes": ""
+        },
+        {
+            "id": "c003",
+            "firstName": "Aisha",
+            "lastName": "Khan",
+            "email": "aisha.khan@example.com",
+            "phone": "+1-415-555-0123",
+            "address": {
+                "street": "220 Valencia St",
+                "city": "San Francisco",
+                "state": "CA",
+                "zip": "94103",
+                "country": "USA"
+            },
+            "joinDate": "2020-12-01",
+            "loyaltyPoints": 560,
+            "preferences": {
+                "favoriteItems": ["Grilled Veggie Platter"],
+                "dietaryRestrictions": ["vegetarian"]
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1077",
+                    "date": "2024-08-20",
+                    "items": [
+                        { "productId": "p12", "name": "Grilled Veggie Platter", "category": "Vegetarian", "quantity": 1, "price": 12.5 },
+                        { "productId": "p15", "name": "Lemonade (bottle)", "category": "Beverage", "quantity": 2, "price": 3.0 }
+                    ],
+                    "total": 18.5
+                },
+                {
+                    "orderId": "o0870",
+                    "date": "2022-04-14",
+                    "items": [
+                        { "productId": "p12", "name": "Grilled Veggie Platter", "category": "Vegetarian", "quantity": 1, "price": 12.5 }
+                    ],
+                    "total": 12.5
+                }
+            ],
+            "notes": "Likes seasonal vegetables."
+        },
+        {
+            "id": "c004",
+            "firstName": "Noah",
+            "lastName": "Gonzales",
+            "email": "noah.gonzales@example.com",
+            "phone": "+1-702-555-0182",
+            "address": {
+                "street": "58 Desert Ridge Blvd",
+                "city": "Las Vegas",
+                "state": "NV",
+                "zip": "89101",
+                "country": "USA"
+            },
+            "joinDate": "2023-01-09",
+            "loyaltyPoints": 75,
+            "preferences": {
+                "favoriteItems": ["Texas Ribs"],
+                "dietaryRestrictions": []
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1210",
+                    "date": "2024-12-01",
+                    "items": [
+                        { "productId": "p02", "name": "Texas Ribs (half rack)", "category": "Meat", "quantity": 1, "price": 18.0 },
+                        { "productId": "p11", "name": "Baked Beans", "category": "Sides", "quantity": 1, "price": 3.5 }
+                    ],
+                    "total": 21.5
+                }
+            ],
+            "notes": "Orders large platters for parties."
+        },
+        {
+            "id": "c005",
+            "firstName": "Olivia",
+            "lastName": "Peterson",
+            "email": "olivia.peterson@example.com",
+            "phone": "+1-929-555-0134",
+            "address": {
+                "street": "140 Flatbush Ave",
+                "city": "Brooklyn",
+                "state": "NY",
+                "zip": "11217",
+                "country": "USA"
+            },
+            "joinDate": "2019-05-30",
+            "loyaltyPoints": 2300,
+            "preferences": {
+                "favoriteItems": ["Maple Glazed Wings", "Mac & Cheese"],
+                "dietaryRestrictions": []
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o2003",
+                    "date": "2024-06-18",
+                    "items": [
+                        { "productId": "p08", "name": "Maple Glazed Wings (10pc)", "category": "Wings", "quantity": 1, "price": 16.0 },
+                        { "productId": "p04", "name": "Mac & Cheese (side)", "category": "Sides", "quantity": 2, "price": 4.5 }
+                    ],
+                    "total": 25.0
+                },
+                {
+                    "orderId": "o1540",
+                    "date": "2023-02-11",
+                    "items": [
+                        { "productId": "p09", "name": "Family BBQ Platter", "category": "Platter", "quantity": 1, "price": 48.0 }
+                    ],
+                    "total": 48.0
+                }
+            ],
+            "notes": "Redeemed a birthday discount in 2024."
+        },
+        {
+            "id": "c006",
+            "firstName": "Ethan",
+            "lastName": "Brown",
+            "email": "ethan.brown@example.com",
+            "phone": "+1-303-555-0167",
+            "address": {
+                "street": "3900 Blake St",
+                "city": "Denver",
+                "state": "CO",
+                "zip": "80205",
+                "country": "USA"
+            },
+            "joinDate": "2024-02-10",
+            "loyaltyPoints": 40,
+            "preferences": {
+                "favoriteItems": ["Smoked Turkey"],
+                "dietaryRestrictions": ["low_sodium"]
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1307",
+                    "date": "2024-03-02",
+                    "items": [
+                        { "productId": "p06", "name": "Smoked Turkey (lb)", "category": "Meat", "quantity": 1, "price": 12.0 }
+                    ],
+                    "total": 12.0
+                }
+            ],
+            "notes": ""
+        },
+        {
+            "id": "c007",
+            "firstName": "Sophia",
+            "lastName": "Martinez",
+            "email": "sophia.martinez@example.com",
+            "phone": "+1-415-555-0175",
+            "address": {
+                "street": "7 Mission St",
+                "city": "San Francisco",
+                "state": "CA",
+                "zip": "94105",
+                "country": "USA"
+            },
+            "joinDate": "2020-09-27",
+            "loyaltyPoints": 890,
+            "preferences": {
+                "favoriteItems": ["BBQ Tofu"],
+                "dietaryRestrictions": ["vegan"]
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1655",
+                    "date": "2024-09-10",
+                    "items": [
+                        { "productId": "p14", "name": "BBQ Tofu Bowl", "category": "Vegan", "quantity": 1, "price": 11.5 },
+                        { "productId": "p15", "name": "Lemonade (bottle)", "category": "Beverage", "quantity": 1, "price": 3.0 }
+                    ],
+                    "total": 14.5
+                }
+            ],
+            "notes": "Requests no dairy on sides."
+        },
+        {
+            "id": "c008",
+            "firstName": "Lucas",
+            "lastName": "Schmidt",
+            "email": "lucas.schmidt@example.com",
+            "phone": "+1-214-555-0152",
+            "address": {
+                "street": "2020 Commerce St",
+                "city": "Dallas",
+                "state": "TX",
+                "zip": "75201",
+                "country": "USA"
+            },
+            "joinDate": "2022-10-05",
+            "loyaltyPoints": 310,
+            "preferences": {
+                "favoriteItems": ["Beef Brisket", "Sweet Potato Fries"],
+                "dietaryRestrictions": []
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1712",
+                    "date": "2024-07-04",
+                    "items": [
+                        { "productId": "p01", "name": "Smoked Brisket (lb)", "category": "Meat", "quantity": 1, "price": 14.5 },
+                        { "productId": "p13", "name": "Sweet Potato Fries", "category": "Sides", "quantity": 1, "price": 4.0 }
+                    ],
+                    "total": 18.5
+                }
+            ],
+            "notes": "Often orders for takeout."
+        },
+        {
+            "id": "c009",
+            "firstName": "Maya",
+            "lastName": "Singh",
+            "email": "maya.singh@example.com",
+            "phone": "+1-617-555-0119",
+            "address": {
+                "street": "55 Beacon St Apt 6",
+                "city": "Boston",
+                "state": "MA",
+                "zip": "02108",
+                "country": "USA"
+            },
+            "joinDate": "2018-11-12",
+            "loyaltyPoints": 1750,
+            "preferences": {
+                "favoriteItems": ["Honey Chipotle Wings"],
+                "dietaryRestrictions": []
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o2201",
+                    "date": "2024-01-20",
+                    "items": [
+                        { "productId": "p08", "name": "Honey Chipotle Wings (10pc)", "category": "Wings", "quantity": 2, "price": 16.0 },
+                        { "productId": "p04", "name": "Mac & Cheese (side)", "category": "Sides", "quantity": 1, "price": 4.5 }
+                    ],
+                    "total": 36.5
+                }
+            ],
+            "notes": "Corporate account; invoices monthly."
+        },
+        {
+            "id": "c010",
+            "firstName": "Daniel",
+            "lastName": "Kim",
+            "email": "daniel.kim@example.com",
+            "phone": "+1-858-555-0107",
+            "address": {
+                "street": "120 Pacific Hwy",
+                "city": "San Diego",
+                "state": "CA",
+                "zip": "92101",
+                "country": "USA"
+            },
+            "joinDate": "2023-06-18",
+            "loyaltyPoints": 195,
+            "preferences": {
+                "favoriteItems": ["Charred Salmon"],
+                "dietaryRestrictions": ["pescatarian"]
+            },
+            "purchaseHistory": [
+                {
+                    "orderId": "o1955",
+                    "date": "2024-11-11",
+                    "items": [
+                        { "productId": "p20", "name": "Charred Salmon Plate", "category": "Seafood", "quantity": 1, "price": 17.5 },
+                        { "productId": "p15", "name": "Lemonade (bottle)", "category": "Beverage", "quantity": 1, "price": 3.0 }
+                    ],
+                    "total": 20.5
+                }
+            ],
+            "notes": "Allergic to peanuts."
+        }
+    ]
+}

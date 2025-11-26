@@ -1,0 +1,34 @@
+{
+    "burgers": [
+        {
+            "id": 1,
+            "name": "Classic Burger",
+            "price": 8.99,
+            "description": "Beef patty with lettuce, tomato, and mayo"
+        },
+        {
+            "id": 2,
+            "name": "Cheese Burger",
+            "price": 9.99,
+            "description": "Beef patty with cheddar cheese, lettuce, and tomato"
+        },
+        {
+            "id": 3,
+            "name": "Bacon Burger",
+            "price": 10.99,
+            "description": "Beef patty with bacon, cheese, and onion"
+        },
+        {
+            "id": 4,
+            "name": "Mushroom Swiss",
+            "price": 10.49,
+            "description": "Beef patty with sautéed mushrooms and swiss cheese"
+        },
+        {
+            "id": 5,
+            "name": "Spicy Jalapeño",
+            "price": 9.49,
+            "description": "Beef patty with jalapeños, pepper jack cheese, and chipotle mayo"
+        }
+    ]
+}
